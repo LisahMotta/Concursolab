@@ -1,19 +1,17 @@
-# ConcursoLab 4.0 — GitHub Pages
+# ConcursoLab 4.1 — GitHub Pages
 
-Aplicativo estático de preparação para TJSP e Analista-Tributário da Receita Federal.
+Aplicativo estático de preparação para TJSP (Escrevente), Receita Federal (Analista-Tributário) e Auditor do Banco Central — Perfil 1 (Supervisão do SFN), FGV.
 
-## Publicação
-1. Crie um repositório chamado ConcursoLab no GitHub.
-2. No repositório, escolha Add file > Upload files e envie index.html e README.md. O arquivo .nojekyll é opcional para este projeto.
-3. Faça commit na branch main.
-4. Settings > Pages > Build and deployment: Deploy from a branch. Selecione main e / (root), depois Save.
-5. A URL de publicação aparecerá na página Pages após a implantação.
+## Atualização de 28/12/2026
+- 121 aulas únicas e 210 questões autorais no banco, incluindo 55 aulas novas e 107 questões novas do BACEN. A trilha BACEN reúne 65 aulas e 141 questões (contando materiais comuns já existentes).
+- BACEN: Edital nº 01/2026, Anexo I — conhecimentos gerais e Perfil 1. Simulado autoral com 90 questões (30 gerais e 60 específicas), distribuição exata por disciplina e mínimos independentes. Dois temas discursivos especializados com espelhos orientadores.
+- Biblioteca de fontes normativas e técnicas do BCB, CMN, Planalto e FGV; plano proporcional ao peso das disciplinas.
+- Preservação dos IDs de todas as aulas e questões já existentes e da chave de armazenamento local. As 545 folhas de respostas históricas continuam disponíveis.
+- Aulas de síntese: não há cobertura exaustiva de todos os subitens; consulte as normas vigentes e as retificações oficiais. As questões novas são autorais, não questões históricas BACEN; nenhum caderno BACEN foi fornecido.
 
-## Conteúdo e privacidade
-- 66 aulas e 103 questões autorais; folhas de respostas de sete provas históricas (545 questões).
-- Os PDFs enviados anteriormente NÃO estão neste repositório. No menu Provas, selecione o caderno e associe sua própria cópia do PDF. O arquivo permanece no navegador (IndexedDB, quando disponível), não é enviado ao servidor.
-- As respostas e o progresso são armazenados no navegador. Exporte/importe o JSON na seção Backup para mudar de dispositivo ou migrar da versão 4.0 offline. Os PDFs precisam ser associados novamente.
-- O GitHub Pages é público por padrão. Não publique os cadernos originais em repositório público sem verificar o direito de redistribuição.
-- Questões históricas não incluem gabaritos oficiais. Importe-os manualmente. O material teórico ainda não cobre todos os subitens de forma exaustiva; consulte as referências legais e vigência.
-
-Aplicativo HTML, CSS e JavaScript sem backend ou dependências de instalação.
+## Publicação e privacidade
+- GitHub Pages: branch main, pasta / (root); index.html é a entrada do site. Não requer backend.
+- PDFs de provas históricas não são publicados. Associe-os localmente em Provas; permanecem no navegador (IndexedDB quando disponível).
+- O progresso fica no navegador. Exporte e importe o backup JSON para mudar de dispositivo. PDFs associados devem ser importados novamente.
+- Correção de provas históricas exige inserir o gabarito oficial correspondente.
+- O simulado BACEN é autoral e pode reutilizar questões de treino por escolha explícita; 90 itens distintos em cada aplicação. Treino normal não repete automaticamente.

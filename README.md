@@ -1,17 +1,19 @@
-# ConcursoLab 4.1 — GitHub Pages
+# ConcursoLab 5.0 — GitHub Pages
 
-Aplicativo estático de preparação para TJSP (Escrevente), Receita Federal (Analista-Tributário) e Auditor do Banco Central — Perfil 1 (Supervisão do SFN), FGV.
+Preparação para TJSP (Escrevente), Receita Federal (Analista-Tributário) e Auditor do Banco Central — Perfil 1 (Supervisão do SFN).
 
-## Atualização de 28/12/2026
-- 121 aulas únicas e 210 questões autorais no banco, incluindo 55 aulas novas e 107 questões novas do BACEN. A trilha BACEN reúne 65 aulas e 141 questões (contando materiais comuns já existentes).
-- BACEN: Edital nº 01/2026, Anexo I — conhecimentos gerais e Perfil 1. Simulado autoral com 90 questões (30 gerais e 60 específicas), distribuição exata por disciplina e mínimos independentes. Dois temas discursivos especializados com espelhos orientadores.
-- Biblioteca de fontes normativas e técnicas do BCB, CMN, Planalto e FGV; plano proporcional ao peso das disciplinas.
-- Preservação dos IDs de todas as aulas e questões já existentes e da chave de armazenamento local. As 545 folhas de respostas históricas continuam disponíveis.
-- Aulas de síntese: não há cobertura exaustiva de todos os subitens; consulte as normas vigentes e as retificações oficiais. As questões novas são autorais, não questões históricas BACEN; nenhum caderno BACEN foi fornecido.
+## Versão 5.0
+- 121 aulas, 308 questões objetivas autorais (98 novas, de cálculo) e 363 cartões de recuperação ativa; 545 posições nas folhas de respostas de sete provas históricas preservadas.
+- **Meu estudo:** desempenho por disciplina pela última resposta objetiva, recomendação baseada em erros e rotina de 120 minutos.
+- **Laboratório:** análise qualitativa de provas VUNESP, FGV e ESAF enviadas; orientações gerais para FCC, Cebraspe e Cesgranrio sem amostra histórica. Rodadas de até cinco questões nunca respondidas, gabarito após entrega completa, confiança, justificativa e análise de cada alternativa; opção explícita de ampliar o tema para a disciplina quando a reserva local não tiver cinco itens. Não há geração livre de questões por IA em tempo real.
+- **Professor:** conteúdo, exemplos e distratores de cada aula, três atividades de resposta aberta com referências ocultas até a conferência.
+- **Compreensão:** explicação livre, perguntas socráticas temáticas, caso prático e autoavaliação fundamentada; botão para copiar contexto e resposta para análise independente no ChatGPT. Não há avaliação semântica automática.
+- **Flashcards:** perguntas conceituais, lacunas e aplicação, uma ideia por cartão; revisão programada, quatro níveis de lembrança (10 minutos, 1 dia, 3+ dias ou 7+ dias) e sessão sem duplicação.
+- **BACEN:** mantém edital Perfil 1, simulado autoral com 90 questões de distribuição exata por disciplina e mínimos independentes, dois temas discursivos e fontes normativas.
 
 ## Publicação e privacidade
-- GitHub Pages: branch main, pasta / (root); index.html é a entrada do site. Não requer backend.
-- PDFs de provas históricas não são publicados. Associe-os localmente em Provas; permanecem no navegador (IndexedDB quando disponível).
-- O progresso fica no navegador. Exporte e importe o backup JSON para mudar de dispositivo. PDFs associados devem ser importados novamente.
-- Correção de provas históricas exige inserir o gabarito oficial correspondente.
-- O simulado BACEN é autoral e pode reutilizar questões de treino por escolha explícita; 90 itens distintos em cada aplicação. Treino normal não repete automaticamente.
+- GitHub Pages: branch main, pasta / (root); index.html é a entrada do site. Não requer backend ou API paga.
+- IDs anteriores e chave de armazenamento local preservados. O progresso é específico do navegador; exporte/importe backup JSON para trocar de dispositivo.
+- PDFs históricos não são publicados. Associe suas cópias na aba Provas; os PDFs ficam no navegador (IndexedDB quando disponível), e não entram no backup. Use gabarito oficial.
+- Aulas de síntese não substituem o edital nem a leitura da legislação vigente. Os conteúdos e questões autorais não são cadernos oficiais; o BACEN não tem prova anterior fornecida. Perfis de banca são qualitativos, não previsões estatísticas.
+- O treinador tradicional permite reinício de ciclo explicitamente; o Laboratório seleciona questões nunca respondidas. O simulado é uma atividade à parte e pode reutilizar itens deliberadamente.

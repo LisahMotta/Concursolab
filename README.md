@@ -1,6 +1,15 @@
-# ConcursoLab 5.0 — GitHub Pages
+# ConcursoLab 5.1 — GitHub Pages
 
 Preparação para TJSP (Escrevente), Receita Federal (Analista-Tributário) e Auditor do Banco Central — Perfil 1 (Supervisão do SFN).
+
+## Versão 5.1 — Programa Cognitivo
+- Trilha compartilhada de 30 dias (24/12/2026 a 22/01/2027), importada integralmente das seções de teoria, exemplos, armadilhas, questões e justificativas da apostila Markdown fornecida.
+- 30 novas aulas e 320 questões autorais independentes do banco anterior: 28 simulados de 10 e duas avaliações de 20. IDs D01-Q01 a D30-Q20 preservados; dia 25 em C/E, pontuação pedagógica de 1/0.
+- Calendário flexível, tempo ativo com pausa, confiança e justificativa, respostas em branco valem zero, correção de todas as alternativas após entrega, anulação pessoal justificada sem alterar o gabarito original.
+- Desempenho por dimensão e tema, relatório final de 40 itens (8 por dimensão), diário de erros, revisão de 1/3/7 dias e recomendação de assuntos prioritários. Sem classificação clínica, QI ou percentis.
+- O progresso cognitivo é único entre os concursos e entra no backup local. Não altera o histórico de questões dos editais, o simulado BACEN ou os módulos da versão 5.0.
+- Total: 151 aulas (121 anteriores + 30 cognitivas), 628 questões autorais (308 + 320) e 363 flashcards existentes. Provas anteriores preservadas como folhas de respostas associáveis.
+- Validação do importador: todos os 320 IDs são únicos, cada gabarito rápido coincide com a correção detalhada, quantidade de itens e alternativas corresponde ao documento. A consistência estrutural não equivale a uma nova revisão pedagógica independente de cada item.
 
 ## Versão 5.0
 - 121 aulas, 308 questões objetivas autorais (98 novas, de cálculo) e 363 cartões de recuperação ativa; 545 posições nas folhas de respostas de sete provas históricas preservadas.

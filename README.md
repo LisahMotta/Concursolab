@@ -1,6 +1,13 @@
-# ConcursoLab 5.1 — GitHub Pages
+# ConcursoLab 5.2 — GitHub Pages
 
 Preparação para TJSP (Escrevente), Receita Federal (Analista-Tributário) e Auditor do Banco Central — Perfil 1 (Supervisão do SFN).
+
+## Versão 5.2 — Apostila de Português
+- 32 aulas complementares, 64 questões inéditas autorais com cinco alternativas comentadas e 96 flashcards. Todas as trilhas incluem o módulo Português.
+- Índice navegável por assunto e página, filtro de aulas pendentes, integração com Professor, Compreensão, Laboratório, Treino e Flashcards. IDs anteriores e progresso preservados.
+- A apostila enviada tem 239 páginas e data de 2003. O conteúdo autoral segue a grafia atual; fontes: VOLP/ABL, Acordo Ortográfico (MEC) e FUNAG. O texto integral e os exercícios originais do PDF não foram republicados.
+- Vincule localmente o arquivo original na aba Português. A edição é validada por SHA-256 nos navegadores compatíveis; IndexedDB guarda o PDF somente neste dispositivo. Links para páginas dependem do visualizador PDF. O PDF não entra no backup.
+- Total: 183 aulas (153 base + 30 cognitivas), 692 questões autorais (372 base + 320 cognitivas), 459 flashcards e sete folhas históricas.
 
 ## Versão 5.1 — Programa Cognitivo
 - Trilha compartilhada de 30 dias (24/12/2026 a 22/01/2027), importada integralmente das seções de teoria, exemplos, armadilhas, questões e justificativas da apostila Markdown fornecida.
